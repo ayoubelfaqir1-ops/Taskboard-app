@@ -1,0 +1,147 @@
+/* Dark Mode Styles */
+:root {
+    --dark-bg: #0f1419;
+    --dark-surface: #1a202c;
+    --dark-element: #2d3748;
+    --dark-border: #4a5568;
+    --dark-text-primary: #f7fafc;
+    --dark-text-secondary: #e2e8f0;
+    --dark-text-tertiary: #cbd5e0;
+    --dark-text-quaternary: #a0aec0;
+    --dark-text-placeholder: #718096;
+    --dark-teal-primary: #4dd4cf;
+    --dark-teal-secondary: #14b8a6;
+    --dark-teal-tertiary: #005461;
+}
+
+.dark .bg-white,
+.dark .bg-gray-50,
+.dark .bg-gray-100,
+.dark .bg-[\#F4F4F4] {
+    background-color: var(--dark-surface) !important;
+}
+
+.dark .bg-gray-800 {
+    background-color: var(--dark-element) !important;
+}
+
+.dark .bg-gray-900 {
+    background-color: var(--dark-bg) !important;
+}
+
+.dark .text-gray-900 {
+    color: var(--dark-text-primary) !important;
+}
+
+.dark .text-gray-800 {
+    color: var(--dark-text-secondary) !important;
+}
+
+.dark .text-gray-700 {
+    color: var(--dark-text-tertiary) !important;
+}
+
+.dark .text-gray-600 {
+    color: var(--dark-text-quaternary) !important;
+}
+
+.dark .text-gray-500,
+.dark .text-gray-400 {
+    color: var(--dark-text-placeholder) !important;
+}
+
+.dark .text-gray-300 {
+    color: var(--dark-text-tertiary) !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-gray-700 {
+    border-color: var(--dark-border) !important;
+}
+
+/* Custom colors for dark mode */
+.dark .text-\[\#005461\],
+.dark .text-\[\#018790\],
+.dark .text-\[\#00B7B5\] {
+    color: var(--dark-teal-primary) !important;
+}
+
+.dark .hover\:text-\[\#005461\]:hover,
+.dark .hover\:text-\[\#018790\]:hover,
+.dark .hover\:text-\[\#00B7B5\]:hover {
+    color: var(--dark-teal-secondary) !important;
+}
+
+/* Background colors */
+.dark .hover\:bg-\[\#F4F4F4\]:hover,
+.dark .hover\:bg-gray-700:hover,
+.dark .hover\:bg-gray-800:hover {
+    background-color: var(--dark-element) !important;
+}
+
+.dark .focus\:bg-\[\#F4F4F4\]:focus,
+.dark .focus\:bg-gray-700:focus,
+.dark .focus\:bg-gray-800:focus {
+    background-color: var(--dark-element) !important;
+}
+
+/* Focus colors */
+.dark .focus\:text-\[\#005461\]:focus,
+.dark .focus\:text-\[\#018790\]:focus,
+.dark .focus\:text-\[\#00B7B5\]:focus {
+    color: var(--dark-teal-secondary) !important;
+}
+
+/* Input backgrounds */
+.dark input[type="email"],
+.dark input[type="password"],
+.dark input[type="text"] {
+    background-color: var(--dark-element) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+.dark input::placeholder {
+    color: var(--dark-text-placeholder) !important;
+}
+
+.dark input:focus {
+    border-color: var(--dark-teal-primary) !important;
+    box-shadow: 0 0 0 3px rgba(77, 212, 207, 0.1) !important;
+}
+
+/* Button hover states */
+.dark .hover\:bg-\[\#005461\]:hover {
+    background-color: var(--dark-teal-tertiary) !important;
+}
+
+/* Shadow adjustments */
+.dark .shadow-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4) !important;
+}
+
+.dark .shadow-sm {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark .shadow {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.5), 0 1px 2px 0 rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Navbar specific */
+.dark nav {
+    background-color: rgba(26, 32, 44, 0.9) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Card backgrounds */
+.dark .bg-white\/90 {
+    background-color: rgba(26, 32, 44, 0.9) !important;
+}
+
+/* Login/Register card */
+.dark .shadow-lg {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2) !important;
+}
